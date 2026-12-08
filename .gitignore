@@ -1,0 +1,5 @@
+.DS_Store
+*.bak
+*.v6.*
+node_modules/
+.env
